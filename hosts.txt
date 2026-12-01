@@ -163,6 +163,7 @@
 ||bi.pst.tech^
 ||biglion.ru^
 ||bitrix.info^
+||browser-intake-us5-datadoghq.com^
 ||browser.sentry-cdn.com^
 ||buildable-a41794e8cd5f.intercom-mail.com^
 ||bz2.olx.uz^
@@ -249,6 +250,7 @@
 ||homeprv.lgtvcommon.com^
 ||hooks.slack.com^
 ||hopigrarn.com^
+||http-intake.logs.us5.datadoghq.com^
 ||hypersexs.online^
 ||i.pinimg.com^
 ||images.github.media^
