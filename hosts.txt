@@ -278,6 +278,7 @@
 ||linkonclick.com^
 ||livetileedge.dsx.mp.microsoft.com^
 ||location.bloomberg.com^
+||log.aliyuncs.com^
 ||log.tailscale.com^
 ||log16-normal-alisg.tiktokv.com.edgekey.net^
 ||log16-normal-alisg.tiktokv.com^
