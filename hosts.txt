@@ -86,6 +86,7 @@
 @@||mask-api.icloud.com^
 @@||mg.mail.notion.so^
 @@||myscreen.ru^
+@@||na1.hubspotlinks.com^
 @@||nnmstatic.win^
 @@||oca.nflxvideo.net^
 @@||officeapps.live.com^
