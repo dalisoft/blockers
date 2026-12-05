@@ -3,7 +3,7 @@
 ! Description: Balance between privacy and usability.
 ! Homepage: https://github.com/dalisoft/blockers
 ! License: https://github.com/dalisoft/blockers/blob/master/LICENSE
-! Last modified: 2026-12-01T20:16:42+0500
+! Last modified: 2026-12-05T12:03:03+0500
 !
 !rule@@||activity.windows.com^
 !rule@@||alfabit.org^
@@ -123,6 +123,7 @@
 ||a888.net.eu.org^
 ||aax-us-iad.amazon.com^
 ||aaxads.com^
+||ab.chatgpt.com^
 ||activation.gfe.nvidia.com^
 ||adfox.yandex.ru^
 ||admitad-connect.com^
@@ -278,6 +279,7 @@
 ||linkonclick.com^
 ||livetileedge.dsx.mp.microsoft.com^
 ||location.bloomberg.com^
+||log.aliyuncs.com^
 ||log.tailscale.com^
 ||log16-normal-alisg.tiktokv.com.edgekey.net^
 ||log16-normal-alisg.tiktokv.com^
