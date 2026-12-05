@@ -123,6 +123,7 @@
 ||a888.net.eu.org^
 ||aax-us-iad.amazon.com^
 ||aaxads.com^
+||ab.chatgpt.com^
 ||activation.gfe.nvidia.com^
 ||adfox.yandex.ru^
 ||admitad-connect.com^
