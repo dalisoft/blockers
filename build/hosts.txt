@@ -3,7 +3,7 @@
 ! Description: Balance between privacy and usability.
 ! Homepage: https://github.com/dalisoft/blockers
 ! License: https://github.com/dalisoft/blockers/blob/master/LICENSE
-! Last modified: 2026-12-05T14:41:42+0500
+! Last modified: 2026-12-05T15:52:34+0500
 !
 !rule@@||activity.windows.com^
 !rule@@||alfabit.org^
@@ -69,6 +69,7 @@
 @@||dls-account.di.atlas.samsung.com^
 @@||edgewise.app^
 @@||emaillinks.soundiiz.com^
+@@||f.hubspotemail.net^
 @@||files.manuscdn.com^
 @@||fonts.gstatic.com^
 @@||fstream.binance.com^
