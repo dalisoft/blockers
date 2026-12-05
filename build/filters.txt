@@ -1,5 +1,5 @@
 ! Title: @dalisoft filter
-! Last modified: 2026-12-05T12:03:03+0500
+! Last modified: 2026-12-05T14:41:42+0500
 ! Expires: 2 days
 ! Description: Addition to list of filters to boost and optimize website
 ! Homepage: https://github.com/dalisoft/blockers
