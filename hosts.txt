@@ -66,6 +66,7 @@
 @@||click.discord.com^
 @@||crt.sectigo.com^
 @@||ct.sendgrid.net^
+@@||dls-account.di.atlas.samsung.com^
 @@||edgewise.app^
 @@||emaillinks.soundiiz.com^
 @@||files.manuscdn.com^
