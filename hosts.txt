@@ -69,6 +69,7 @@
 @@||dls-account.di.atlas.samsung.com^
 @@||edgewise.app^
 @@||emaillinks.soundiiz.com^
+@@||eu-west-1.awstrack.me^
 @@||f.hubspotemail.net^
 @@||files.manuscdn.com^
 @@||fonts.gstatic.com^
