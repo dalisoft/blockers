@@ -61,6 +61,7 @@
 @@||appleid.cdn-apple.com^
 @@||blog.logrocket.com^
 @@||ccode.dev^
+@@||cdn2.smoot.apple.com^
 @@||chart.apis.google.com^
 @@||chat.qwen.ai^
 @@||click.discord.com^
@@ -187,7 +188,6 @@
 ||cdn.viqeo.tv^
 ||cdn.walkme.com^
 ||cdn1.affirm.com^
-||cdn2.smoot.apple.com^
 ||cdpbeacon.lgtvcommon.com^
 ||cdpsvc.lgtvcommon.com^
 ||cella.home.hedbor.org^
