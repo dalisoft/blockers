@@ -125,6 +125,7 @@
 @@||www.fbsbx.com^
 @@||www.notion.so^
 @@||neon.com^
+@@||indieperks.dev^
 ||a.nel.cloudflare.com^
 ||a888.net.eu.org^
 ||aax-us-iad.amazon.com^
