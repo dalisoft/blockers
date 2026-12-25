@@ -3,7 +3,7 @@
 ! Description: Balance between privacy and usability.
 ! Homepage: https://github.com/dalisoft/blockers
 ! License: https://github.com/dalisoft/blockers/blob/master/LICENSE
-! Last modified: 2026-12-20T00:38:46+0500
+! Last modified: 2026-12-25T07:07:46+0500
 !
 !rule@@||activity.windows.com^
 !rule@@||alfabit.org^
@@ -81,6 +81,7 @@
 @@||i.applelife.ru^
 @@||i.instagram.com^
 @@||idiagnostics.apple.com^
+@@||indieperks.dev^
 @@||ipstack.com^
 @@||iso.pop-os.org^
 @@||kenjo.io^
@@ -91,6 +92,7 @@
 @@||mg.mail.notion.so^
 @@||myscreen.ru^
 @@||na1.hubspotlinks.com^
+@@||neon.com^
 @@||nnmstatic.win^
 @@||oca.nflxvideo.net^
 @@||officeapps.live.com^
@@ -117,6 +119,7 @@
 @@||t.co^
 @@||tokenized.play.google.com^
 @@||track.pstmrk.it^
+@@||us-east-1.resend-ct.com^
 @@||ut.taobao.com^
 @@||vlscppe.microsoft.com^
 @@||web.money^
