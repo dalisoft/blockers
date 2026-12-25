@@ -119,6 +119,7 @@
 @@||t.co^
 @@||tokenized.play.google.com^
 @@||track.pstmrk.it^
+@@||us-east-1.resend-ct.com^
 @@||ut.taobao.com^
 @@||vlscppe.microsoft.com^
 @@||web.money^
